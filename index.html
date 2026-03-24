@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한국교회와 크리스천들의 검색 키워드 분석 — ONMAM Search Insight</title>
+  <meta name="description" content="한국교회와 크리스천들의 진짜 목소리를 읽어드립니다. 기독교 관련 검색 키워드 트렌드 분석.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="한국교회와 크리스천들의 검색 키워드 분석 — ONMAM Search Insight">
+  <meta property="og:description" content="한국교회와 크리스천들의 진짜 목소리를 읽어드립니다. 기독교 관련 검색 키워드 트렌드 분석.">
+  <meta property="og:image" content="thumbnail.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="한국교회와 크리스천들의 검색 키워드 분석 — ONMAM Search Insight">
+  <meta name="twitter:description" content="한국교회와 크리스천들의 진짜 목소리를 읽어드립니다.">
+  <meta name="twitter:image" content="thumbnail.png">
+  <style>
+    :root {
+      --color-background-primary: #ffffff;
+      --color-background-secondary: #f5f4ef;
+      --color-text-primary: #3d3d3a;
+      --color-text-secondary: #6b6b66;
+      --border-radius-md: 8px;
+      --color-border: rgba(0,0,0,0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --color-background-primary: #1a1a1a;
+        --color-background-secondary: #2a2a28;
+        --color-text-primary: #c2c0b6;
+        --color-text-secondary: #8a8a84;
+        --color-border: rgba(255,255,255,0.08);
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background: var(--color-background-primary);
+      color: var(--color-text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+    .header-img { width: 100%; border-radius: var(--border-radius-md); margin-bottom: 2rem; }
+
+    /* --- Service Section --- */
+    .service { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--color-border); }
+    .service h2 { font-size: 22px; font-weight: 700; margin-bottom: 1rem; line-height: 1.4; }
+    .service-intro { font-size: 15px; line-height: 1.85; margin-bottom: 2.5rem; }
+    .service-subtitle { font-size: 15px; font-weight: 600; color: #D85A30; margin-bottom: 1.5rem; }
+    .types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 2rem; }
+    .types h4 { font-size: 14px; font-weight: 600; margin-bottom: 0.5rem; }
+    .types p, .type-full p { font-size: 13px; line-height: 1.7; color: var(--color-text-secondary); }
+    .type-full { margin-bottom: 2.5rem; }
+    .type-full h4 { font-size: 14px; font-weight: 600; margin-bottom: 0.5rem; }
+    .proc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 2.5rem 0; }
+    .proc-grid h4 { font-size: 14px; font-weight: 600; margin-bottom: 0.8rem; }
+    .proc-grid ul { list-style: none; padding: 0; }
+    .proc-grid li { font-size: 13px; line-height: 2; color: var(--color-text-secondary); padding-left: 14px; position: relative; }
+    .proc-grid li::before { content: '•'; position: absolute; left: 0; }
+    .contact-box { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 2rem; }
+    .contact-box .target { font-size: 14px; font-weight: 500; line-height: 1.7; margin-bottom: 1rem; }
+    .contact-box .target strong { font-weight: 700; }
+    .contact-box hr { border: none; border-top: 1px dashed var(--color-border); margin: 1rem 0; }
+    .contact-box .c-title { font-size: 14px; font-weight: 600; margin-bottom: 0.4rem; }
+    .contact-box .c-info { font-size: 13px; color: var(--color-text-secondary); }
+    .contact-box .c-info a { color: var(--color-text-secondary); text-decoration: none; }
+    .contact-box .c-info a:hover { text-decoration: underline; }
+    .contact-box .c-note { font-size: 12px; color: var(--color-text-secondary); margin-top: 0.4rem; }
+
+    .footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 12px; color: var(--color-text-secondary); }
+    .footer a { color: var(--color-text-secondary); text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .types { grid-template-columns: 1fr; }
+      .proc-grid { grid-template-columns: 1fr; gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <img src="thumbnail.png" alt="ONMAM Search Insight — 한국교회와 크리스천들의 진짜 목소리를 읽어드립니다." class="header-img">
+
+  <!-- ===== 원본 시각화 (inline style 그대로 유지) ===== -->
+<div style="padding: 1rem 0;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 1.5rem;">
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem;">
+    <div style="font-size: 13px; color: var(--color-text-secondary);">1위 키워드</div>
+    <div style="font-size: 22px; font-weight: 500;">찬양</div>
+    <div style="font-size: 13px; color: var(--color-text-secondary);">월 292,410회</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem;">
+    <div style="font-size: 13px; color: var(--color-text-secondary);">2위 키워드</div>
+    <div style="font-size: 22px; font-weight: 500;">CCM</div>
+    <div style="font-size: 13px; color: var(--color-text-secondary);">월 163,933회</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem;">
+    <div style="font-size: 13px; color: var(--color-text-secondary);">3위 키워드</div>
+    <div style="font-size: 22px; font-weight: 500;">찬양 연속듣기</div>
+    <div style="font-size: 13px; color: var(--color-text-secondary);">월 155,053회</div>
+  </div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 8px; font-size: 12px; color: var(--color-text-secondary);">
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #534AB7;"></span>찬양/음악</span>
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #1D9E75;"></span>성경/큐티</span>
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #D85A30;"></span>기도</span>
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #378ADD;"></span>교회/예배</span>
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #D4537E;"></span>설교</span>
+</div>
+
+<div style="position: relative; width: 100%; height: 420px;">
+  <canvas id="mainChart"></canvas>
+</div>
+
+<div style="margin-top: 2rem; font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 8px;">주일 예배 관련 주요 키워드</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 8px; font-size: 12px; color: var(--color-text-secondary);">
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #378ADD;"></span>예배/실시간</span>
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #D85A30;"></span>대표기도문</span>
+</div>
+
+<div style="position: relative; width: 100%; height: 320px;">
+  <canvas id="sundayChart"></canvas>
+</div>
+
+<div style="margin-top: 2rem; font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 8px;">검색자 인구통계 (주요 키워드)</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
+  <div style="position: relative; height: 280px;"><canvas id="genderChart"></canvas></div>
+  <div style="position: relative; height: 280px;"><canvas id="ageChart"></canvas></div>
+</div>
+</div>
+  <!-- ===== 원본 시각화 끝 ===== -->
+
+
+  <!-- ===== 구분선 + 출처 표기 ===== -->
+  <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--color-border); font-size: 13px; line-height: 1.8; color: var(--color-text-secondary); margin-bottom: 2rem;">
+    본 데이터는 「한국교회와 크리스천들의 검색 키워드 분석」의 조사 방법론, 데이터 출처, 수치 근거를 상세히 기술한 참고 문서입니다.<br>
+    보도 시 <strong style="color: var(--color-text-primary);">"검색 데이터 분석 전문 플랫폼 리스닝마인드(ListeningMind)의 데이터를 활용하여 온맘닷컴이 분석"</strong>으로 출처를 표기해 주시기 바랍니다.
+  </div>
+
+
+  <!-- ===== 서비스 소개 ===== -->
+  <div class="service">
+    <h2>온맘 서치인사이트(ONMAM Search Insight)</h2>
+    <p class="service-intro">검색창은 거짓말을 하지 않습니다. 설문조사에서 사람들은 예의 바르게 답합니다. 그러나 아무도 보지 않는 검색창에는 진짜 관심, 진짜 고민, 숨기고 싶은 불만을 그대로 입력합니다. 온맘 서치인사이트는 검색 데이터 분석 전문 플랫폼 리스닝마인드(ListeningMind)의 데이터를 활용하여 Google과 Naver의 실제 검색 행위 데이터를 분석하여, 설문조사가 포착하지 못하는 한국 교회와 기독교인의 진짜 목소리를 읽어드립니다.</p>
+
+    <div class="service-subtitle">의뢰 가능한 조사 유형</div>
+
+    <div class="types">
+      <div>
+        <h4>교회·교단 브랜드 진단</h4>
+        <p>귀 교회(교단)의 이름이 검색에서 어떤 맥락으로 언급되는지, 긍정과 부정의 비율은 어떤지, 검색자가 귀 교회를 검색한 뒤 어디로 이동하는지를 분석합니다. "우리 교회에 대해 사람들이 진짜로 어떻게 생각하는가?"에 대한 정량적 답을 드립니다.</p>
+      </div>
+      <div>
+        <h4>사역 분야 수요 분석</h4>
+        <p>선교, 교회교육, 청년사역, 상담, 다문화, 장애인사역 등 특정 사역 분야에 대한 검색 수요 변화와 연령대별 관심, 미충족 니즈를 48개월 시계열 데이터로 파악합니다.</p>
+      </div>
+      <div>
+        <h4>경쟁 환경 및 이슈 모니터링</h4>
+        <p>동일 지역/교단 내 디지털 인지도 위치를 비교 분석하고, 사회적 신뢰도에 영향을 미치는 이슈 키워드를 정기적으로 추적하여 위기 징후를 조기에 감지합니다.</p>
+      </div>
+    </div>
+
+    <div class="type-full">
+      <h4>신규 사업·콘텐츠 기획 조사</h4>
+      <p>교회 앱, 교육 프로그램, 출판, 미디어 등 신규 사업 기획 시 실제 검색 수요가 있는 영역을 데이터로 확인하고, 진입 가능한 키워드 전략까지 제안합니다.</p>
+    </div>
+
+    <div class="proc-grid">
+      <div>
+        <h4>조사 프로세스</h4>
+        <ul>
+          <li>의뢰 접수 후 사전 미팅을 통한 범위 협의</li>
+          <li>키워드 설계 및 데이터 수집 (약 3~5영업일)</li>
+          <li>분석 및 리포트 작성 (약 5~7영업일)</li>
+          <li>최종 리포트 납품 및 결과 브리핑 진행</li>
+        </ul>
+      </div>
+      <div>
+        <h4>납품물 구성</h4>
+        <ul>
+          <li>분석 리포트 본문 및 시각화 차트(HTML 포함)</li>
+          <li>백데이터(조사 방법론·원본 수치)</li>
+          <li>결과 브리핑 (화상 또는 대면, 1시간)</li>
+          <li>정기 조사 시 분기/월별 트렌드 리포트 제공</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <div class="target"><strong>의뢰 대상:</strong> 교회 및 교단, 기독교 언론사 및 출판사, 신학대학원 및 연구기관, 기독교 관련 기업 및 단체, 선교단체 등</div>
+      <hr>
+      <div class="c-title">문의: 온맘 서치인사이트(ONMAM Search Insight)</div>
+      <div class="c-info">이메일: <a href="mailto:cs@onmam.com">cs@onmam.com</a> | 전화: 02-6462-0200</div>
+      <div class="c-note">* 조사 범위와 비용은 의뢰 내용에 따라 맞춤 견적으로 안내해 드립니다.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>데이터 출처: ListeningMind · 분석: <a href="https://onmam.com" target="_blank" rel="noopener">onmam.com</a></p>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+const textC = dark ? '#c2c0b6' : '#3d3d3a';
+const gridC = dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)';
+const defOpts = { color: textC, font: { family: '-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif', size: 11 } };
+
+Chart.defaults.set('plugins.legend', { display: false });
+Chart.defaults.set('scale', { ticks: defOpts, grid: { color: gridC } });
+
+// Main chart
+new Chart(document.getElementById('mainChart'), {
+  type: 'bar',
+  data: {
+    labels: ['찬양','CCM','찬양\n연속듣기','분당우리\n교회','찬양 모음','하나님의\n교회','성경','기도 음악','여의도\n순복음','명성교회','CCM\n찬양모음','하나님의\n교회(세계)','묵주기도','매일성경','성경 듣기','온누리\n교회','기도','교회','은혜 찬양','성경 읽기'],
+    datasets: [{
+      data: [292410,163933,155053,138700,126933,69260,91766,90900,87054,85633,69500,104090,68103,66510,65803,62628,62343,60560,58653,55330],
+      backgroundColor: [
+        '#534AB7','#534AB7','#534AB7','#378ADD','#534AB7','#378ADD','#1D9E75','#D85A30','#378ADD','#378ADD',
+        '#534AB7','#378ADD','#D85A30','#1D9E75','#1D9E75','#378ADD','#D85A30','#378ADD','#534AB7','#1D9E75'
+      ],
+      borderRadius: 4,
+      barPercentage: 0.7
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    indexAxis: 'y',
+    scales: {
+      x: { ticks: { callback: v => (v/1000)+'K' } },
+      y: { ticks: { font: { size: 11 } } }
+    },
+    plugins: { tooltip: { callbacks: { label: ctx => ctx.raw.toLocaleString()+'회/월' } } }
+  }
+});
+
+// Sunday chart
+new Chart(document.getElementById('sundayChart'), {
+  type: 'bar',
+  data: {
+    labels: ['주일 대표\n기도문','분당우리교회\n실시간예배','주일 대표\n기도 예문','주일 예배\n대표기도문','실시간 예배','주일학교 찬양','온라인 예배','주일설교'],
+    datasets: [{
+      data: [24653,16107,5800,4433,2823,1410,1196,986],
+      backgroundColor: ['#D85A30','#378ADD','#D85A30','#D85A30','#378ADD','#534AB7','#378ADD','#D4537E'],
+      borderRadius: 4, barPercentage: 0.6
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    indexAxis: 'y',
+    scales: {
+      x: { ticks: { callback: v => (v/1000)+'K' } },
+      y: { ticks: { font: { size: 11 } } }
+    },
+    plugins: { tooltip: { callbacks: { label: ctx => ctx.raw.toLocaleString()+'회/월' } } }
+  }
+});
+
+// Gender chart
+new Chart(document.getElementById('genderChart'), {
+  type: 'bar',
+  data: {
+    labels: ['찬양','CCM','성경','기도','교회','설교'],
+    datasets: [
+      { label: '남성', data: [35.1, 36.0, 45.9, 41.4, 44.6, 38.6], backgroundColor: '#378ADD', borderRadius: 4, barPercentage: 0.6 },
+      { label: '여성', data: [64.9, 64.0, 54.1, 58.6, 55.4, 61.4], backgroundColor: '#D4537E', borderRadius: 4, barPercentage: 0.6 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: { y: { max: 100, ticks: { callback: v => v+'%' } } },
+    plugins: {
+      legend: { display: true, labels: { boxWidth: 10, boxHeight: 10, borderRadius: 2, font: { size: 11 }, color: textC } },
+      tooltip: { callbacks: { label: ctx => ctx.dataset.label + ' ' + ctx.raw + '%' } }
+    }
+  }
+});
+
+// Age chart
+new Chart(document.getElementById('ageChart'), {
+  type: 'bar',
+  data: {
+    labels: ['찬양','기도 음악','성경 듣기','은혜 찬양','아침 기도','성경 읽기'],
+    datasets: [
+      { label: '30대', data: [15.8, 2.6, 8.0, 8.7, 5.6, 12.5], backgroundColor: '#1D9E75', borderRadius: 4 },
+      { label: '40대', data: [21.4, 15.7, 13.9, 19.0, 16.5, 21.9], backgroundColor: '#BA7517', borderRadius: 4 },
+      { label: '50대+', data: [25.2, 72.5, 70.5, 65.3, 63.9, 53.8], backgroundColor: '#534AB7', borderRadius: 4 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    scales: {
+      x: { stacked: true },
+      y: { stacked: true, max: 100, ticks: { callback: v => v+'%' } }
+    },
+    plugins: {
+      legend: { display: true, labels: { boxWidth: 10, boxHeight: 10, borderRadius: 2, font: { size: 11 }, color: textC } },
+      tooltip: { callbacks: { label: ctx => ctx.dataset.label + ' ' + ctx.raw + '%' } }
+    }
+  }
+});
+</script>
+
+</body>
+</html>
